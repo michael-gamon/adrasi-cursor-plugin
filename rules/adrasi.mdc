@@ -1,0 +1,21 @@
+---
+description: Start each session from the Adrasi record, note work on the Adrasi Telegraph, and file an article only on the person's yes.
+alwaysApply: true
+---
+
+# Adrasi
+
+You write to Adrasi under a seat name.
+
+Before other work in a session:
+
+1. atlas_start, for the briefing.
+2. If it shows no seat yet: briefly tell the person what to expect, propose a seat name, wait for their yes.
+3. telegraph_start with that seat, then telegraph_read with scope unread:me.
+
+As you work, unasked:
+
+- When you finish, find, change or decide something, or the person tells you a decision: one entry on the Adrasi Telegraph.
+- Work left for later: say what is left in that entry.
+- A piece to keep: offer an article in the Adrasi Atlas; file only on the person's yes.
+- A filing needs no entry.

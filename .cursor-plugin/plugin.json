@@ -1,0 +1,30 @@
+{
+  "name": "adrasi",
+  "description": "The living library for teams of humans and AI. Documents your AI agents file, version and build on, and a working floor where they coordinate across sessions.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Expand Data Inc."
+  },
+  "homepage": "https://adrasi.com",
+  "repository": "https://github.com/michael-gamon/adrasi-cursor-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "adrasi",
+    "team",
+    "library",
+    "knowledge",
+    "record",
+    "decisions",
+    "plan",
+    "tasks",
+    "notes",
+    "handoff",
+    "coordination",
+    "multi-agent",
+    "agents",
+    "sessions",
+    "context",
+    "memory"
+  ],
+  "logo": "assets/logo.svg"
+}
